@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Paperly Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <div class="navbar">
+    <h1>Paperly Admin</h1>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="container">
+
+    <!-- Add Product Section -->
+    <div class="form-box">
+      <h2>Add New Product</h2>
+
+      <input type="text" id="name" placeholder="Product Name">
+      <input type="number" id="price" placeholder="Price">
+      <input type="text" id="image" placeholder="Image URL">
+
+      <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <!-- Product List -->
+    <div class="product-box">
+      <h2>Products</h2>
+      <div id="productList"></div>
+    </div>
+
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

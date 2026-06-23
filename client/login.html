@@ -1,46 +1,81 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-<title>Paperly</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Paperly Login</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="container">
+<nav class="navbar">
+  <div class="logo">𝐏𝐚𝐩𝐞𝐫𝐥𝐲</div>
 
-<h1>Paperly 🌿</h1>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="products.html">Products</a>
+  </div>
+</nav>
 
-<p>Paper Products Store</p>
+<div class="login-container">
 
-<div class="login">
+  <h1>Welcome to Paperly</h1>
+  <p class="subtext">Login as Customer or Admin</p>
 
-<h2>Customer Login</h2>
+  <div class="login-boxes">
 
-<input type="email" placeholder="Email">
+    <!-- CUSTOMER LOGIN -->
+    <div class="login-card">
+      <h2>Customer Login</h2>
 
-<input type="password"
-placeholder="Password">
+      <input type="text" id="custUser" placeholder="Username or Email">
+      
+      <input type="password" id="custPass" placeholder="Enter password">
 
-<button>Login</button>
+      <button onclick="loginCustomer()">Login</button>
+    </div>
 
-<hr>
+    <!-- ADMIN LOGIN -->
+    <div class="login-card">
+      <h2>Admin Login</h2>
 
-<h2>Admin Login</h2>
+      <input type="text" id="adminUser" placeholder="Username or Email">
+      <input type="password" id="adminPass" placeholder="Enter admin password">
 
-<input type="text"
-placeholder="Admin ID">
+      <button onclick="loginAdmin()">Login</button>
+    </div>
 
-<input type="password"
-placeholder="Password">
-
-<button>Admin Login</button>
+  </div>
 
 </div>
 
-</div>
+<script>
+function loginCustomer() {
+  let user = document.getElementById("custUser").value;
+  let pass = document.getElementById("custPass").value;
+
+  if (user && pass) {
+    alert("Customer login successful!");
+    window.location.href = "cart.html";
+  } else {
+    alert("Please enter username/email and password");
+  }
+}
+
+function loginAdmin() {
+  let user = document.getElementById("adminUser").value;
+  let pass = document.getElementById("adminPass").value;
+
+  // allow username OR email (simple check)
+  if ((user === "shikha" || user === "shikha@gmail.com") && pass === "1234") {
+    alert("Admin login successful!");
+    window.location.href = "admin.html";
+  } else {
+    alert("Invalid admin credentials");
+  }
+}
+</script>
 
 </body>
-
 </html>

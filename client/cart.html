@@ -1,47 +1,90 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Paperly - Products</title>
+  <meta charset="UTF-8">
+  <title>Paperly Products</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+<!-- NAVBAR -->
 <nav class="navbar">
-  <h2>Paperly</h2>
-  <div>
+  <div class="logo">𝐏𝐚𝐩𝐞𝐫𝐥𝐲</div>
+
+  <div class="nav-links">
     <a href="home.html">Home</a>
-    <a href="products.html">Products</a>
     <a href="login.html">Login</a>
+    <a href="cart-page.html">Cart</a>
+  </div>
+
+  <div class="cart-icon">
+    🛒 <span id="cartCount">0</span>
   </div>
 </nav>
 
-<h1 class="title">Our Products</h1>
+<!-- PRODUCTS -->
+<section class="product-page">
 
-<div class="product-container">
+  <h1>Our Products</h1>
 
-  <div class="card">
-    <h3>A4 Sheets</h3>
-    <p>High quality printing paper</p>
-    <span>₹120</span>
-    <button>Buy Now</button>
+  <div class="product-grid">
+
+    <div class="product-card">
+      <img src="images/cupp.jpg" alt="">
+      <h3>Paper Coffee Cup</h3>
+      <p>Hot & cold drink cup</p>
+      <h4>₹5</h4>
+      <button onclick="addToCart('Paper Coffee Cup', 5)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/platee.jpg" alt="">
+      <h3>Paper Plates</h3>
+      <p>Eco-friendly plates</p>
+      <h4>₹10</h4>
+      <button onclick="addToCart('Paper Plates', 10)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/bag.jpg" alt="">
+      <h3>Paper Bags</h3>
+      <p>Strong eco bags</p>
+      <h4>₹15</h4>
+      <button onclick="addToCart('Paper Bags', 15)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/tissue.jpg" alt="">
+      <h3>Paper Tissue</h3>
+      <p>Eco-friendly tissue</p>
+      <h4>₹50</h4>
+      <button onclick="addToCart('Paper Tissue', 50)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/lunchbag.jpg" alt="">
+      <h3>Paper lunchbag</h3>
+      <p>Eco-friendly paper lunch bag for safe and easy food carrying.</p>
+      <h4>₹20</h4>
+      <button onclick="addToCart('Paper lunchbag', 20)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="images/straw.jpg" alt="">
+      <h3>Paper straw</h3>
+      <p>Eco-friendly paper straw for safe and easy beverage consumption.</p>
+      <h4>₹40</h4>
+      <button onclick="addToCart('Paper straw', 40)">Add to Cart</button>
+    </div>
+
+
   </div>
 
-  <div class="card">
-    <h3>Notebook</h3>
-    <p>200 pages ruled notebook</p>
-    <span>₹80</span>
-    <button>Buy Now</button>
-  </div>
+</section>
 
-  <div class="card">
-    <h3>Sticky Notes</h3>
-    <p>Colorful memo pads</p>
-    <span>₹50</span>
-    <button>Buy Now</button>
-  </div>
-
-</div>
-
+<!-- JS FILE LINK -->
 <script src="script.js"></script>
+
 </body>
 </html>

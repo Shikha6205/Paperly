@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart - Paperly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo">𝐏𝐚𝐩𝐞𝐫𝐥𝐲</div>
+
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="cart.html">Products</a>
+  </div>
+
+  <div class="cart-icon">
+    🛒 <span id="cartCount">0</span>
+  </div>
+</nav>
+
+<section class="cart-container">
+
+  <h1>Your Cart</h1>
+
+  <div id="cartItems"></div>
+
+  <div class="cart-summary">
+    <h2>Total: ₹<span id="totalPrice">0</span></h2>
+    <button onclick="checkout()">Checkout</button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<script>
+function renderCart() {
+  let container = document.getElementById("cartItems");
+  container.innerHTML = "";
+
+  let total = 0;
+
+  cart.forEach((item, index) => {
+    total += item.price * item.qty;
+
+    container.innerHTML += `
+      <div class="cart-item">
+        <h3>${item.name}</h3>
+        <p>Price: ₹${item.price}</p>
+
+        <div class="qty">
+          <button onclick="changeQty(${index}, -1)">-</button>
+          <span>${item.qty}</span>
+          <button onclick="changeQty(${index}, 1)">+</button>
+        </div>
+
+        <button onclick="removeItem(${index})">Remove</button>
+      </div>
+    `;
+  });
+
+  document.getElementById("totalPrice").innerText = total;
+  updateCartCount();
+}
+
+function changeQty(index, change) {
+  cart[index].qty += change;
+
+  if (cart[index].qty <= 0) {
+    cart.splice(index, 1);
+  }
+
+  saveCart();
+  renderCart();
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  saveCart();
+  renderCart();
+}
+
+function checkout() {
+  alert("Order placed successfully!");
+  cart = [];
+  saveCart();
+  renderCart();
+}
+
+renderCart();
+</script>
+
+</body>
+</html>

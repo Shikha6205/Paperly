@@ -1,29 +1,94 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Paperly - Home</title>
+  <meta charset="UTF-8">
+  <title>Paperly</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+<!-- NAVBAR -->
 <nav class="navbar">
-  <h2>Paperly</h2>
-  <div>
+  <div class="logo">𝐏𝐚𝐩𝐞𝐫𝐥𝐲</div>
+
+  <div class="nav-links">
     <a href="home.html">Home</a>
-    <a href="products.html">Products</a>
     <a href="login.html">Login</a>
+    
   </div>
 </nav>
 
+<!-- HERO SECTION -->
 <section class="hero">
-  <h1>Welcome to Paperly 📄</h1>
-  <p>Your one-stop shop for all paper products</p>
+  <h1>Paperly</h1>
+  <p class="quote">“Simple paper, endless creativity.”</p>
+  <p class="subtext">Your one-stop destination for all paper essentials.</p>
 
-  <a href="products.html">
-    <button>Shop Now</button>
+  <a href="login.html">
+    <button class="btn">Get Started</button>
   </a>
 </section>
 
-<script src="script.js"></script>
+<!-- PRODUCT PREVIEW -->
+<section class="products-preview">
+  <h2>Featured Products</h2>
+
+  <div class="product-container">
+
+    <div class="card">
+    <img src="images/cupp.jpg" alt="Paper coffee cup" class="product-img">
+      <h3>Disposable paper coffee cups</h3>
+      <p>A single-use paper cup for serving hot or cold drinks.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/platee.jpg" alt="Paper plates" class="product-img">
+      <h3>Disposable plates</h3>
+      <p>High-quality paper plates for your next party or gathering.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/bag.jpg" alt="Paper bags" class="product-img">
+      <h3>Disposable bags</h3>
+      <p>Convenient and eco-friendly paper bags for your shopping needs.</p>
+    </div>
+
+  </div>
+
+  <a href="login.html">
+    <button class="btn secondary">View All Products</button>
+  </a>
+</section>
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Paperly</h3>
+      <p>Simple paper, endless creativity. Eco-friendly products for a better tomorrow.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Login</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: support@paperly.com</p>
+      <p>Phone: +91 98765 43210</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Paperly. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
 </body>
 </html>
