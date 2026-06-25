@@ -370,3 +370,10 @@ input:focus{
 .admin-card h2{
  color:#5a189a;
 }
+
+.product-line{
+    text-align:center;
+    margin-top:50px;
+    margin-bottom:20px;
+    color: #5a189a;
+}
